@@ -1,0 +1,20 @@
+package com.tnsif.food.entities;
+
+public class Customer extends User {
+
+    private Cart cart;
+
+    public Customer(int userId, String username, long contactNo) {
+        super(userId, username, contactNo);
+        this.cart = new Cart();   // each customer gets one cart
+    }
+
+    public Cart getCart() {
+        return cart;
+    }
+
+    @Override
+    public String toString() {
+        return "Customer [id=" + getUserId() + ", name=" + getUsername() + "]";
+    }
+}
